@@ -12,7 +12,7 @@ the temperature sensor reading, the fan speed and memory usage (used/total).
 
 - [G]raphical CPU load bar
 - [P]ercentage for each core (text)
-- [A]verage CPU load (txt)
+- [A]verage CPU load (text)
 - [F]ahrenheit instead of ℃
 - [S]hort - omit max CPU frequency and total memory value
 
