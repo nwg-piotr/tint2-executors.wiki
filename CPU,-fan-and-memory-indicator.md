@@ -5,7 +5,30 @@ the temperature sensor reading, the fan speed and memory usage (used/total).
 
 ![cpu-fan-memory zoom](http://nwg.pl/wiki-tint2-executors/cpu-fan-memory-zoom.png)
 
-**Command:** `python ~/tint2-executors/cpu-fan-memory.py [-options]`
+## Command:
+`python ~/tint2-executors/cpu-fan-memory.py [-options]`
+
+## Optional argument: -GPAS (case insensitive)
+
+- [G]raphical CPU load bar
+- [P]ercentage for each core (text)
+- [A]verage CPU load (txt)
+- [F]ahrenheit instead of ℃
+- [S]hort - omit max CPU frequency and total memory value
+
+Note: avoid combining A with P and G - this will slow the script down.
+
+Called with no argument the script will display un[S]hortened line with temperature in ℃
+and [G]raphical CPU load indicator, e.g.:
+
+_▁▂___█_ 1.7/3.3GHz 47℃ 2500/m 2.7/15.6GB
+
+`python ~/tint2-executors/cpu-fan-memory.py -afs` displays [A]verage CPU load, Fahrenheit temperature
+and [S]hortens frequency and memory indication, e.g.:
+
+CPU: 13.4% 2.9Ghz 141.8℉ 2500/m 3.2GB
+
+Note: certain sensors may be unavailable on certain machines.
 
 ## Sample executor:
 ```
