@@ -14,7 +14,7 @@ If, for some mysterious reason, you would like to see the brightness and volume 
 
 ## Sample executor:
 
-'''
+```
 #-------------------------------------
 # Executor 2
 execp = new
@@ -36,4 +36,4 @@ execp_background_id = 0
 execp_centered = 0
 execp_icon_w = 0
 execp_icon_h = 0
-'''
+```
