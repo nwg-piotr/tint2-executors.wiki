@@ -11,6 +11,7 @@ This script collects data on the Internet connection speed over time, and saves 
 `~/tint2-executors/speedtest.sh`
 
 ## Sample executor:
+(Check and save results every half an hour)
 
 ```
 #-------------------------------------
