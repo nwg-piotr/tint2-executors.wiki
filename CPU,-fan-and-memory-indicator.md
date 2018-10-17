@@ -6,3 +6,5 @@ the temperature sensor reading, the fan speed and memory usage (used/total).
 ![cpu-fan-memory zoom](http://nwg.pl/wiki-tint2-executors/cpu-fan-memory-zoom.png)
 
 **Command:** `python ~/tint2-executors/cpu-fan-memory.py [-options]`
+
+[cpu fan memory.py](cpu fan memory.py)
