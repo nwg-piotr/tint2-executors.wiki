@@ -14,9 +14,9 @@ This script collects data on the Internet connection speed over time, and saves 
 
 ```
 #-------------------------------------
-# Executor 3
+# Executor 6
 execp = new
-execp_command = ~/tint2-executors/speedtest.sh
+execp_command = ~/tint2-executors/./speedtest.sh
 execp_interval = 1800
 execp_has_icon = 0
 execp_cache_icon = 1
@@ -29,7 +29,7 @@ execp_uwheel_command =
 execp_dwheel_command = 
 execp_font_color = #000000 100
 execp_padding = 0 0
-execp_background_id = 0
+execp_background_id = -1
 execp_centered = 0
 execp_icon_w = 0
 execp_icon_h = 0
