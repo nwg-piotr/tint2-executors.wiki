@@ -14,7 +14,7 @@ If, for some mysterious reason, you would like to see the brightness and volume 
 
 ## Troubleshooting:
 
-If brightness display doesn't work for you with `xorg-xbacklight`, e.g. on Radeon graphics, you may use the [`light` package](https://github.com/haikarainen/light) (`light-git` (AUR) on Arch Linux).
+If brightness display doesn't work for you with `xorg-xbacklight`, e.g. on Radeon graphics, you may use the [`light` package](https://github.com/haikarainen/light) (`light-git` (AUR) on Arch Linux). Install the package, hash out one and unhash another line, as described in comments.
 
 ## Sample executor:
 
