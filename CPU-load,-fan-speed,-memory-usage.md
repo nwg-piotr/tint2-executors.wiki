@@ -18,7 +18,7 @@ the temperature sensor reading, the fan speed and memory usage (used/total).
 
 **Avoid combining A with P and G**, as this will slow the script down.
 
-Called with no argument the script will display un[S]hortened line with temperature in ℃
+Called with no argument the script will display unshortened line with temperature in ℃
 and [G]raphical CPU load indicator, e.g.:
 
 _▁▂___█_ 1.7/3.3GHz 47℃ 2500/m 2.7/15.6GB
@@ -27,11 +27,11 @@ The command as:
 
 `python ~/tint2-executors/cpu-fan-memory.py -afs` 
 
-displays [A]verage CPU load, Fahrenheit temperature and [S]hortens frequency and memory indication, e.g.:
+displays [A]verage CPU load, [F]ahrenheit temperature and [S]hortens frequency and memory indication, e.g.:
 
 CPU: 13.4% 2.9Ghz 141.8℉ 2500/m 3.2GB
 
-**Certain sensors may be unavailable on certain machines!**
+**Note:** certain sensors may be unavailable on certain machines!
 
 ## Sample executor:
 
