@@ -34,6 +34,9 @@ CPU: 13.4% 2.9Ghz 141.8℉ 2500/m 3.2GB
 **Certain sensors may be unavailable on certain machines!**
 
 ## Sample executor:
+
+Fixed width font strongly recommendable. 
+
 ```
 #-------------------------------------
 # Executor 1
