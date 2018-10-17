@@ -38,7 +38,7 @@ CPU: 13.4% 2.9Ghz 141.8℉ 2500/m 3.2GB
 #-------------------------------------
 # Executor 1
 execp = new
-execp_command = python ~/PycharmProjects/tint2-executors/cpu-fan-memory.py -s
+execp_command = python ~/PycharmProjects/tint2-executors/cpu-fan-memory.py
 execp_interval = 1
 execp_has_icon = 0
 execp_cache_icon = 1
