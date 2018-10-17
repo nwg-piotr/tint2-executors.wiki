@@ -1,3 +1,3 @@
-While playing with Openbox, we need a script to perform some actions not included OOTB. Having to search the same answers again and again on each new machine, I thought it was worth documenting them somewhere for further use.
+While playing with Openbox, we often need a script to perform some actions not included OOTB. Having to search the same answers again and again on each new machine, I thought it was worth documenting them somewhere for further use.
 
 Here you are my collection of executors for the [Tint2 panel](https://gitlab.com/o9000/tint2), which is one of most brilliant and flexible pieces of software I've ever seen. I've just started moving the scripts here from my old notepad, so the collection is going to grow.
