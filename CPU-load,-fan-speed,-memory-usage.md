@@ -8,7 +8,7 @@ the temperature sensor reading, the fan speed and memory usage (used/total).
 ## Command:
 `python ~/tint2-executors/cpu-fan-memory.py [-options]`
 
-## Options: -GPAS (case insensitive)
+## Options: -GPAFS (case insensitive)
 
 - [G]raphical CPU load bar
 - [P]ercentage for each core (text)
