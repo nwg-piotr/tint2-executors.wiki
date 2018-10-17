@@ -12,6 +12,10 @@ If, for some mysterious reason, you would like to see the brightness and volume 
 
 `~/tint2-executors/./brightness-volume-level.sh`
 
+## Troubleshooting:
+
+If brightness display doesn't work for you with `xorg-xbacklight`, e.g. on Radeon graphics, you may use the [`light` package](https://github.com/haikarainen/light) (`light-git` (AUR) on Arch Linux).
+
 ## Sample executor:
 
 ```
