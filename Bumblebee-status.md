@@ -30,6 +30,6 @@ execp_font_color = #ffffff 100
 execp_padding = 0 0
 execp_background_id = 0
 execp_centered = 1
-execp_icon_w = 26
-execp_icon_h = 26
+execp_icon_w = 30
+execp_icon_h = 30
 ```
