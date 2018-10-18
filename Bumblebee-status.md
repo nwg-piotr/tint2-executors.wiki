@@ -2,7 +2,7 @@
 
 Have you ever needed to know if your hybrid (Optimus) laptop is currently running Intel or Nvidia graphics? In GNOME [there was an extension for that](https://extensions.gnome.org/extension/1100/bumblebee-status). Out of boredom I took a look at its code, which resulted in this short script. It simply reads the `/proc/acpi/bbswitch` file and accordingly displays (or not) the Nvidia icon. Of course you need Bumblebee installed.
 
-![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status.png)
+![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-on.png)
 
 ## Command:
 
