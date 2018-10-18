@@ -21,7 +21,7 @@ upd=$(/bin/sh -c "/usr/bin/checkupdates && /usr/bin/trizen -Qqu -a")
 ```
 replace `trizen -Qqu -a` with your favourite AUR helper and an appropriate command.
 
-2. In the executor below, in the line:
+2. In the executor below, in the left click command:
 ```
 execp_lclick_command = xfce4-terminal -e 'sh -c "trizen -Syyu ; echo Finished, press enter to close; read; 
 ```
