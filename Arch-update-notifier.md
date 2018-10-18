@@ -9,4 +9,12 @@ the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRoc
 
 `xfce4-terminal` or another terminal, `trizen` or another AUR helper, `libnotify` and a [notification server](https://wiki.archlinux.org/index.php/Desktop_notifications#Notification_servers) to see the updates list as a notification (optionally).
 
-**Command:** ~/tint2-executors/./arch-update.sh
+## Command: ~/tint2-executors/./arch-update.sh
+
+## Customization:
+
+In the line:
+```
+upd=$(/bin/sh -c "/usr/bin/checkupdates && /usr/bin/trizen -Qqu -a")
+```
+replace trizen with your favourite AUR helper.
