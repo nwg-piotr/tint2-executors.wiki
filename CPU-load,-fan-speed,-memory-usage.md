@@ -12,6 +12,8 @@ Inspired by @tknomanzr 's [cpu.py](https://github.com/tknomanzr/scripts/blob/mas
 ## Command:
 `python ~/tint2-executors/cpu-fan-memory.py [-options]`
 
+(remember to replace `python` with `python3` if necessary)
+
 ## Options: -GPAFS (case insensitive)
 
 - [G]raphical CPU load bar
