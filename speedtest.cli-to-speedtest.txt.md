@@ -5,7 +5,7 @@ This script collects data on the Internet connection speed over time, and saves 
 ![speedtest-cli >> txt](http://nwg.pl/wiki-tint2-executors/speedtest-cli-txt.png)
 
 ## Dependencies:
-`speedtest-cli` and optionally `libnotify`.
+`speedtest-cli`, optionally `libnotify` and a [notification server](https://wiki.archlinux.org/index.php/Desktop_notifications#Notification_servers) (in my case `xfce4-notifyd`).
 
 ## Command:
 `~/tint2-executors/speedtest.sh`
