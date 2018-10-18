@@ -39,7 +39,7 @@ CPU: 13.4% 2.9Ghz 141.8℉ 2500/m 3.2GB
 
 ## Sample executor:
 
-Fixed width font strongly recommendable. 
+Fixed width font strongly recommendable. Remember to replace `python` with `python3` if necessary.
 
 ```
 #-------------------------------------
