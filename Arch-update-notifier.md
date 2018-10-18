@@ -15,13 +15,13 @@ the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRoc
 
 ## Customization:
 
-In the [arch-update.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/arch-update.sh) script line:
+1. In the [arch-update.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/arch-update.sh) script line:
 ```
 upd=$(/bin/sh -c "/usr/bin/checkupdates && /usr/bin/trizen -Qqu -a")
 ```
 replace `trizen -Qqu -a` with your favourite AUR helper and an appropriate command.
 
-In the executor below, in the line:
+2. In the executor below, in the line:
 ```
 execp_lclick_command = xfce4-terminal -e 'sh -c "trizen -Syyu ; echo Finished, press enter to close; read; 
 ```
