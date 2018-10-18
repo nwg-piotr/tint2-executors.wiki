@@ -12,7 +12,7 @@ Inspired by @tknomanzr 's [cpu.py](https://github.com/tknomanzr/scripts/blob/mas
 ## Command:
 `python ~/tint2-executors/cpu-fan-memory.py [-options]`
 
-(remember to replace `python` with `python3` if necessary)
+(remember to replace `python` with `python3` if python2 is default in your system)
 
 ## Options: -GPAFS (case insensitive)
 
