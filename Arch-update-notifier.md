@@ -13,8 +13,8 @@ the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRoc
 
 ## Customization:
 
-In the line:
+In the [arch-update.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/arch-update.sh) script line:
 ```
 upd=$(/bin/sh -c "/usr/bin/checkupdates && /usr/bin/trizen -Qqu -a")
 ```
-replace trizen with your favourite AUR helper.
+replace `trizen -Qqu -a` with your favourite AUR helper and an appropriate command.
