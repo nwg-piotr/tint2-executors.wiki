@@ -1,6 +1,6 @@
 ## [arch-update.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/arch-update.sh)
 
-If you didn't decide to install `pamac`, you may miss an icon to show that updates are available. I really enjoyed
+If you didn't decide to install `pamac`, you may miss an icon to show that updates are available. I really enjoy
 the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRochet/arch-update) and took a look at its code. In contrary to the original, I decided to check both Arch repos and AUR at the same time.
 
 ![Arch update notifier](http://nwg.pl/wiki-tint2-executors/arch-update.png)
