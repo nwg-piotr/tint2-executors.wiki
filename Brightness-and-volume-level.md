@@ -8,7 +8,7 @@ If, for some mysterious reason, you would like to see the brightness and volume 
 
 `alsa-utils`, `xorg-xbacklight` or `light-git`
 
-If the [light](https://github.com/haikarainen/light) package found, it'll be preferred before `xbacklight`, since `xbacklight` doesn't work with Radeon graphics.
+If the [light](https://github.com/haikarainen/light) package found, it'll be preferred before `xbacklight`, since the latter doesn't work with Radeon graphics.
 
 ## Command:
 
