@@ -7,7 +7,7 @@ the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRoc
 
 ## Dependencies:
 
-`xfce4-terminal` or another terminal, `trizen` or another AUR helper, `libnotify` and a [notification server](https://wiki.archlinux.org/index.php/Desktop_notifications#Notification_servers) to see the updates list as a notification (optionally).
+`pacman-contrib', `xfce4-terminal` or another terminal, `trizen` or another AUR helper, `libnotify` and a [notification server](https://wiki.archlinux.org/index.php/Desktop_notifications#Notification_servers) to see the updates list as a notification (optionally).
 
 ## Command: 
 
