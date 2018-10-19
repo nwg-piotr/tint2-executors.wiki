@@ -8,6 +8,8 @@ If, for some mysterious reason, you would like to see the brightness and volume 
 
 `alsa-utils`, `xorg-xbacklight` or `light-git`
 
+The script will prefer the [light](https://github.com/haikarainen/light) package before `xbacklight`, since `xbacklight` doesn't work with Radeon graphics.
+
 ## Command:
 
 `~/tint2-executors/./brightness-volume-level.sh`
