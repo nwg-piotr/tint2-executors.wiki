@@ -1,6 +1,6 @@
 ## [brightness-volume-level.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/brightness-volume-level.sh)
 
-If, for some mysterious reason, you would like to see the brightness and volume level in your Tint2 panel, you may use this script. It doesn't perform any action to set brightness or volume. I use it with [obhud](https://github.com/nwg-piotr/obhud), which provides brightness and volume keys - and much more.
+If, for some mysterious reason, you would like to see the brightness and volume level in your Tint2 panel, you may use this script. It doesn't perform any action to set levels. I use it with [obhud](https://github.com/nwg-piotr/obhud), which provides brightness and volume keys - and much more.
 
 ![brightness and volume level](http://nwg.pl/wiki-tint2-executors/brightness-volume-level.png)
 
