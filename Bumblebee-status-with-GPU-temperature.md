@@ -4,9 +4,12 @@ A variant of the script [bbswitch-status.sh](https://github.com/nwg-piotr/tint2-
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-temp.png)
 
-In-game example: [Full image](http://nwg.pl/wiki-tint2-executors/witcher.png)
+In-game example:
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/witcher.png)
+
+[Full image here](http://nwg.pl/wiki-tint2-executors/witcher.png)
+
 ## Dependencies:
 
 `nvidia-smi`
