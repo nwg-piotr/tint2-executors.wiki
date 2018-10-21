@@ -2,7 +2,7 @@
 
 A variant of the script [bbswitch-status.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/bbswitch-status.sh) script, which uses the `nvidia-smi` package to display the NVIDIA icon with the temperature indication.
 
-![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-temper.png)
+![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-temp.png)
 
 ## Command:
 
