@@ -8,7 +8,6 @@ In-game example:
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/witcher.png)
 [Full image here](http://nwg.pl/wiki-tint2-executors/witcher.png)
-
 ## Dependencies:
 
 `nvidia-smi`
