@@ -7,7 +7,6 @@ A variant of the script [bbswitch-status.sh](https://github.com/nwg-piotr/tint2-
 In-game example:
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/witcher.png)
-
 [Full image here](http://nwg.pl/wiki-tint2-executors/witcher.png)
 
 ## Dependencies:
