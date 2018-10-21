@@ -4,7 +4,7 @@ A variant of the [bbswitch-status.sh](https://github.com/nwg-piotr/tint2-executo
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-temp.png)
 
-In-game example: [**Full image here**](http://nwg.pl/wiki-tint2-executors/witcher.png)
+In-game example (click to enlarge):
 
 [![bbswitch-status](http://nwg.pl/wiki-tint2-executors/witcher.png)](http://nwg.pl/wiki-tint2-executors/witcher.png)
 
