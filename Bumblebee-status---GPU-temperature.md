@@ -4,6 +4,10 @@ A variant of the script [bbswitch-status.sh](https://github.com/nwg-piotr/tint2-
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-temp.png)
 
+## Dependencies:
+
+`nvidia-smi`
+
 ## Command:
 
 `~/tint2-executors/bbswitch-status-temp.sh`
