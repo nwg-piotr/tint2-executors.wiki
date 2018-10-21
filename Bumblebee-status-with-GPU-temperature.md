@@ -4,9 +4,9 @@ A variant of the script [bbswitch-status.sh](https://github.com/nwg-piotr/tint2-
 
 ![bbswitch-status](http://nwg.pl/wiki-tint2-executors/bumblebee-status-temp.png)
 
-In-game example:
+In-game example [see big picture](http://nwg.pl/wiki-tint2-executors/witcher.png):
 
-![bbswitch-status](http://nwg.pl/wiki-tint2-executors/witcher.png)(http://nwg.pl/wiki-tint2-executors/witcher.png)
+![bbswitch-status](http://nwg.pl/wiki-tint2-executors/witcher.png)
 
 ## Dependencies:
 
