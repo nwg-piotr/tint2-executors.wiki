@@ -11,3 +11,29 @@ This script displays an appropriate brightness icon, according to the current br
 ## Command:
 
 `~/tint2-executors/brightness-icon.sh`
+
+## Sample executor:
+
+```
+#-------------------------------------
+# Executor 2
+execp = new
+execp_command = ~/tint2-executors/brightness-icon.sh
+execp_interval = 1
+execp_has_icon = 1
+execp_cache_icon = 1
+execp_continuous = 0
+execp_markup = 1
+execp_tooltip = ↓ left click right ↑
+execp_lclick_command = xbacklight -5
+execp_rclick_command = xbacklight +5
+execp_mclick_command = 
+execp_uwheel_command = 
+execp_dwheel_command = 
+execp_font_color = #000000 100
+execp_padding = 0 0
+execp_background_id = 0
+execp_centered = 0
+execp_icon_w = 26
+execp_icon_h = 26
+```
