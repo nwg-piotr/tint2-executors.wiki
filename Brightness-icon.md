@@ -14,6 +14,8 @@ This script displays an appropriate brightness icon, according to the current br
 
 ## Sample executor:
 
+*For `light` light package replace `xbacklight -5` with `light -U 5` and `xbacklight +5` with `light -A 5`.*
+
 ```
 #-------------------------------------
 # Executor 2
