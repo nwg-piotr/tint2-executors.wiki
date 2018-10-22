@@ -1,6 +1,6 @@
 ## [brightness-icon.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/brightness-icon.sh)
 
-This script displays an appropriate brightness icon, according to the current brightness level. By assigning left/right click command you may decrease/increase the level.
+This script displays an appropriate brightness icon, according to the current brightness level. By assigning left/right click command you may decrease/increase the brightness.
 
 ![brightness icon](http://nwg.pl/wiki-tint2-executors/brightness-icon.png)
 
@@ -14,7 +14,9 @@ This script displays an appropriate brightness icon, according to the current br
 
 ## Sample executor:
 
-*For `light` light package replace `xbacklight -5` with `light -U 5` and `xbacklight +5` with `light -A 5`.*
+For `light` package replace:
+- `xbacklight -5` with `light -U 5`
+- `xbacklight +5` with `light -A 5`
 
 ```
 #-------------------------------------
