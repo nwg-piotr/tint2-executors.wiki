@@ -4,6 +4,10 @@ If, for some mysterious reason, you would like to see the brightness and volume 
 
 ![brightness and volume level](http://nwg.pl/wiki-tint2-executors/brightness-volume-level.png)
 
+The [brightness-volume-inline.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/brightness-volume-inline.sh) variant displays the line which looks better in a thin panel:
+
+![brightness and volume inline](http://nwg.pl/wiki-tint2-executors/brightness-volume-inline.png)
+
 ## Dependencies:
 
 `bc`, `alsa-utils`, `xorg-xbacklight` or `light-git`
@@ -13,6 +17,10 @@ If the `light` package found, it'll be preferred before `xbacklight`, since the 
 ## Command:
 
 `~/tint2-executors/./brightness-volume-level.sh`
+
+In-line version:
+
+`~/tint2-executors/./brightness-volume-inline.sh`
 
 ## Sample executor:
 
