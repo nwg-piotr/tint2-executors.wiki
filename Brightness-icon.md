@@ -2,7 +2,7 @@
 
 This script displays an appropriate brightness icon, according to the current brightness level. By assigning left/right click command you may decrease/increase the brightness.
 
-![brightness icon](http://nwg.pl/wiki-tint2-executors/brightness-icon.png)
+![brightness icon](http://nwg.pl/wiki-tint2-executors/brightness-icon1.png)
 
 ## Dependencies:
 
