@@ -1,0 +1,39 @@
+## [battery-icon.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/battery-icon.sh)
+
+This script has mainly aesthetic values: it should rather be used next to the built-in Tint2 battery indicator, not instead of it. It displays an appropriate battery icon, according to the current charge level and charging state.
+
+![battery icon](http://nwg.pl/wiki-tint2-executors/battery-icon.png)
+
+## Dependencies:
+
+`acpi`
+
+## Command:
+
+`~/tint2-executors/battery-icon.sh`
+
+## Sample executor:
+
+```
+#-------------------------------------
+# Executor 6
+execp = new
+execp_command = ~/tint2-executors/battery-icon.sh
+execp_interval = 5
+execp_has_icon = 1
+execp_cache_icon = 1
+execp_continuous = 1
+execp_markup = 1
+execp_tooltip = 
+execp_lclick_command = 
+execp_rclick_command = 
+execp_mclick_command = 
+execp_uwheel_command = 
+execp_dwheel_command = 
+execp_font_color = #000000 100
+execp_padding = 0 0
+execp_background_id = 0
+execp_centered = 0
+execp_icon_w = 26
+execp_icon_h = 26
+```
