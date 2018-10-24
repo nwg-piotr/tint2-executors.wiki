@@ -6,7 +6,7 @@ This script displays an appropriate brightness icon, according to the current br
 
 ## Dependencies:
 
-`xorg-xbacklight` or `light-git` (AUR). Check the [project site](https://github.com/haikarainen/light) for info on other Linux distributions. For notifications: `libnotify`, `xfce4-notifyd` or another notification server. Also the helper `notify-bri.sh` script.
+`xorg-xbacklight` or `light-git` (AUR). Check the [project site](https://github.com/haikarainen/light) for info on other Linux distributions. For notifications (helper `notify-bri.sh` script): `libnotify`, `xfce4-notifyd` or another notification server.
 
 ## Command:
 
