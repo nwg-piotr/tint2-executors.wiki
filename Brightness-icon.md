@@ -6,7 +6,7 @@ This script displays an appropriate brightness icon, according to the current br
 
 ## Dependencies:
 
-`xorg-xbacklight` or `light-git` (AUR). Check the [project site](https://github.com/haikarainen/light) for info on other Linux distributions.
+`xorg-xbacklight` or `light-git` (AUR). Check the [project site](https://github.com/haikarainen/light) for info on other Linux distributions. For notifications: `libnotify`, `xfce4-notifyd` or another notification server.
 
 ## Command:
 
@@ -28,9 +28,9 @@ execp_has_icon = 1
 execp_cache_icon = 1
 execp_continuous = 0
 execp_markup = 1
-execp_tooltip = ↓ left click right ↑
-execp_lclick_command = xbacklight -5
-execp_rclick_command = xbacklight +5
+execp_tooltip = ↓ | ↑
+execp_lclick_command = xbacklight -5 &&  ~/tint2-executors/notify-bri.sh
+execp_rclick_command = xbacklight +5 &&  ~/tint2-executors/notify-bri.sh
 execp_mclick_command = 
 execp_uwheel_command = 
 execp_dwheel_command = 
