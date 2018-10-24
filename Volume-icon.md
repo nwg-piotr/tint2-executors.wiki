@@ -18,7 +18,7 @@ This script displays an appropriate volume icon, according to the current volume
 #-------------------------------------
 # Executor 3
 execp = new
-execp_command = ~/PycharmProjects/tint2-executors/volume-icon.sh
+execp_command = ~/tint2-executors/volume-icon.sh
 execp_interval = 1
 execp_has_icon = 1
 execp_cache_icon = 1
