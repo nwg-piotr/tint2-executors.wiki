@@ -6,7 +6,7 @@ This script displays an appropriate volume icon, according to the current volume
 
 ## Dependencies:
 
-`alsa-utils`; for notifications (helper `notify-bri.sh` script called by the executor): `libnotify`, `xfce4-notifyd` or another notification server.
+`alsa-utils`; for notifications (helper `notify-vol.sh` script called by the executor): `libnotify`, `xfce4-notifyd` or another notification server.
 
 ## Command:
 
