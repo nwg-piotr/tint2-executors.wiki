@@ -2,7 +2,7 @@ While playing with Openbox, we often need a script to perform some actions not i
 
 The [Tint2 panel](https://gitlab.com/o9000/tint2) - a brilliant and flexible piecs of software - allows to execute scripts every certain period of time. And here you are my collection of scripts and executors (not that I use them all together):
 
-![My Tint2 panels](http://nwg.pl/wiki-tint2-executors/my-panels.png)
+[![My Tint2 panels](http://nwg.pl/wiki-tint2-executors/my-panels.png)](http://nwg.pl/wiki-tint2-executors/my-panels.png)
 
 ### Installation:
 
