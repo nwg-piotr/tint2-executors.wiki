@@ -8,7 +8,7 @@ Note that the script __does not check if AC connected__, but if the battery is c
 
 ## Dependencies:
 
-`acpi`
+`acpi`; optionally (for left click notification): `libnotify`, `xfce4-notifyd` or another notification server
 
 ## Command:
 
