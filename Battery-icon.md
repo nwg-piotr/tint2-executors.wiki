@@ -2,6 +2,8 @@
 
 This script has mainly aesthetic values: it should rather be used next to the built-in Tint2 battery indicator, not instead of it. It displays an appropriate battery icon, according to the current charge level and charging state.
 
+Note that the script __does not check if AC connected__, but if the battery is currently in "Charging" state. Opposites are "Not charging" (AC plugged in) and "Discharging" (AC unplugged). I believe this way the icon is more useful at observing the charge/discharge cycle.
+
 ![battery icon](http://nwg.pl/wiki-tint2-executors/battery-icon.png)
 
 ## Dependencies:
