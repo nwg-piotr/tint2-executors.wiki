@@ -27,7 +27,7 @@ execp_cache_icon = 1
 execp_continuous = 1
 execp_markup = 1
 execp_tooltip = 
-execp_lclick_command = 
+execp_lclick_command = b=$(acpi -b) && notify-send "$b"
 execp_rclick_command = 
 execp_mclick_command = 
 execp_uwheel_command = 
