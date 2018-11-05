@@ -1,4 +1,4 @@
-## [cpu-fan-memory.py](cpu-fan-memory.py)
+## [cpu-fan-memory.py](https://github.com/nwg-piotr/tint2-executors/blob/master/cpu-fan-memory.py)
 
 This script uses the `python-psutil` module to display the CPU average load, frequency (current/max),
 the temperature sensor reading, the fan speed and memory usage (used/total).
