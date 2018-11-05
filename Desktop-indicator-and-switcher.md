@@ -23,6 +23,8 @@ Called with no argument the script will just return the patch to appropriate ico
 
 ### Sample executor:
 
+(switching desktops assigned to mouse scroll events)
+
 ```
 #-------------------------------------
 # Executor 2
