@@ -1,7 +1,7 @@
 ## [cpu-fan-mem.py](https://github.com/nwg-piotr/tint2-executors/blob/master/cpu-fan-mem.py)
 
 This script uses the `python-psutil` module to display the CPU average load, frequency (current/max),
-the temperature sensor reading, the fan speed and memory usage (used/total). *The previous [cpu-fan-memory.py script](https://github.com/nwg-piotr/tint2-executors/blob/master/cpu-fan-memory.py) has been completely re-written. Please use this version instead*.
+the temperature sensor reading, the fan speed and memory usage (used/total). **The previous [cpu-fan-memory.py](https://github.com/nwg-piotr/tint2-executors/blob/master/cpu-fan-memory.py) script is deprecated. Please use this version instead**.
 
 Inspired by @tknomanzr 's [cpu.py](https://github.com/tknomanzr/scripts/blob/master/tint2/executors/cpu.py).
 
@@ -29,7 +29,7 @@ python ~/tint2-executors/cpu-fan-memory.py [-C{components}] [-F] [-T]
 Customize display with arguments: -Cgpastfm -F -T
 
 ```
--C stands for Components (in any order):
+-C stands for Components (in any order and number):
     g - (g)raphical CPU load bar
     p - (p)ercentage for each core (text)
     a - (a)verage CPU load (text)
