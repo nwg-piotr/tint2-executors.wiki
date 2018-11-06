@@ -33,7 +33,7 @@ Customize display with arguments: -Cgpaqstfm -F -T
     g - (g)raphical CPU load bar
     p - (p)ercentage for each core (text)
     a - (a)verage CPU load (text)
-    q - fre(q)ency for each thread
+    q - fre(q)ency for each thread OR
     Q - fre(Q)ency for each thread/max frequency
     s - current CPU (s)peed OR
     S - current/max CPU (S)peed
