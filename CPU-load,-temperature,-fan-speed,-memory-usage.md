@@ -39,17 +39,27 @@ Customize display with arguments: -Cgpastfm -F -T
 -T - print execution time
 ```
 
+If no `-C` argument given, `-CgStfM` will be used by default.
+
 Sample usage:
 
 ```
+No arguments, default display:
+
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py
 _▁__▁___ 1.2/3.3GHz 47.0℃ 2500/m 3.5/15.6GB
+
+Custom display, CPU average load, speed and memory w/o max values:
 
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -Castfm
 CPU: 3.6% 1.9GHz 47.0℃ 2500/m 3.5GB
 
+Percentage for each core:
+
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -CpStfM
 07% 02% 05% 02% 02% 05% 04% 03% 1.2/3.3GHz 49.0℃ 2500/m 3.5/15.6GB
+
+Fahrenheit temperature:
 
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -F
 ________ 1.8/3.3GHz 118.4℉ 2500/m 3.5/15.6GB
