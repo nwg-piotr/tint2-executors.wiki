@@ -29,11 +29,11 @@ Customize display with arguments: -Cgpastfm -F -T
     g - (g)raphical CPU load bar
     p - (p)ercentage for each core (text)
     a - (a)verage CPU load (text)
-    s - current CPU (s)peed
+    s - current CPU (s)peed OR
     S - current/max CPU (S)peed
     t - CPU (t)emperature
     f - (f)an speed
-    m - (m)emory in use
+    m - (m)emory in use OR
     M - (M)emory in use/total
 -F - use Fahrenheit instead of ℃
 -T - print execution time
