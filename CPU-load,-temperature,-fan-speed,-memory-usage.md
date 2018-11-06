@@ -71,14 +71,41 @@ ________ 1.8/3.3GHz 118.4℉ 2500/m 3.5/15.6GB
 
 ### Execution time:
 
-Since executing of some `psutil` functions, especially `psutil.cpu_percent` takes quite a long time, it makes sense to learn how long it takes your certain, customized command. To do so, use the `-T` argument:
+Since executing of some `psutil` functions, especially `psutil.cpu_percent` takes quite a long time, it makes sense to learn how long it takes your certain, customized command to produce output. To do so, use the `-T` argument:
 
 ```
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -CgStfM -T
 ________ 1.6/3.3GHz 49.0℃ 2500/m 3.5/15.6GB [1.067s]
 ```
 
-Execution of the command above takes 1.067 second. If so, it makes sense to set the executor interval a at least 2 seconds:
+Execution of the command above takes 1.067 second. If so, it makes sense to set at least 2 seconds long interval:
 ```
 execp_interval = 2
+```
+
+### Sample executor:
+
+```
+#-------------------------------------
+# Executor 1
+execp = new
+execp_command = python ~/tint2-executors/cpu-fan-mem.py
+execp_interval = 2
+execp_has_icon = 0
+execp_cache_icon = 1
+execp_continuous = 1
+execp_markup = 1
+execp_tooltip = 
+execp_lclick_command = 
+execp_rclick_command = 
+execp_mclick_command = 
+execp_uwheel_command = 
+execp_dwheel_command = 
+execp_font = Monospace 10
+execp_font_color = #aaaaff 100
+execp_padding = 0 0
+execp_background_id = 0
+execp_centered = 0
+execp_icon_w = 0
+execp_icon_h = 0
 ```
