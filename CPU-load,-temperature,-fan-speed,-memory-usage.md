@@ -26,13 +26,15 @@ python ~/tint2-executors/cpu-fan-memory.py [-C{components}] [-F] [-T]
 
 ### Arguments:
 
-Customize display with arguments: -Cgpastfm -F -T
+Customize display with arguments: -Cgpaqstfm -F -T
 
 ```
 -C stands for Components (in any order and number):
     g - (g)raphical CPU load bar
     p - (p)ercentage for each core (text)
     a - (a)verage CPU load (text)
+    q - fre(q)ency for each thread
+    Q - fre(Q)ency for each thread/max frequency
     s - current CPU (s)peed OR
     S - current/max CPU (S)peed
     t - CPU (t)emperature
