@@ -21,7 +21,7 @@ Note that the script __does not check if AC connected__, but if the battery is c
 # Executor 6
 execp = new
 execp_command = ~/tint2-executors/battery-icon.sh
-execp_interval = 3
+execp_interval = 30
 execp_has_icon = 1
 execp_cache_icon = 1
 execp_continuous = 1
