@@ -15,6 +15,10 @@ Called with no argument, the script will display following data (if appropriate 
 
 [![cpu-fan-mem](http://nwg.pl/wiki-tint2-executors/cpu-fan-mem.png)](http://nwg.pl/wiki-tint2-executors/cpu-fan-mem.png)
 
+### Dependencies:
+
+`python` (`python3`), `python-psutil` (`python3-psutil`)
+
 ### Command
 ```
 python ~/tint2-executors/cpu-fan-memory.py [-C{components}] [-F] [-T]
@@ -63,4 +67,18 @@ Fahrenheit temperature:
 
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -F
 ________ 1.8/3.3GHz 118.4℉ 2500/m 3.5/15.6GB
+```
+
+### Execution time:
+
+Since executing of some `psutil` functions, especially `psutil.cpu_percent` takes quite a long time, it makes sense to learn how long it takes your certain, customized command. To do so, use the `-T` argument:
+
+```
+[piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -CgStfM -T
+________ 1.6/3.3GHz 49.0℃ 2500/m 3.5/15.6GB [1.067s]
+```
+
+Execution of the command above takes 1.067 second. If so, it makes sense to set the executor interval a at least 2 seconds:
+```
+execp_interval = 2
 ```
