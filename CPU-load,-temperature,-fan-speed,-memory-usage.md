@@ -13,7 +13,7 @@ Called with no argument, the script will display following data (if appropriate 
 - fan speed
 - memory available/total
 
-![cpu-fan-mem](http://nwg.pl/wiki-tint2-executors/cpu-fan-mem.png)
+[![cpu-fan-mem](http://nwg.pl/wiki-tint2-executors/cpu-fan-mem.png)](http://nwg.pl/wiki-tint2-executors/cpu-fan-mem.png)
 
 ### Command
 ```
@@ -37,4 +37,20 @@ Customize display with arguments: -Cgpastfm -F -T
     M - (M)emory in use/total
 -F - use Fahrenheit instead of ℃
 -T - print execution time
+```
+
+Sample usage:
+
+```
+[piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py
+_▁__▁___ 1.2/3.3GHz 47.0℃ 2500/m 3.5/15.6GB
+
+[piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -Castfm
+CPU: 3.6% 1.9GHz 47.0℃ 2500/m 3.5GB
+
+[piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -CpStfM
+07% 02% 05% 02% 02% 05% 04% 03% 1.2/3.3GHz 49.0℃ 2500/m 3.5/15.6GB
+
+[piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -F
+________ 1.8/3.3GHz 118.4℉ 2500/m 3.5/15.6GB
 ```
