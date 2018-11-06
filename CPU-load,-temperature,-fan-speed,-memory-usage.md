@@ -83,6 +83,15 @@ Execution of the command above takes 1.067 second. If so, it makes sense to set 
 execp_interval = 2
 ```
 
+### Important note:
+
+Combining (g)raphical CPU load bar or (p)ercentage for each core with (a)verage CPU load **will double execution time**. Not recommended.
+
+```
+[piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -Cga -T
+▁_______ CPU: 3.2% [2.003s]
+``` 
+
 ### Sample executor:
 
 ```
