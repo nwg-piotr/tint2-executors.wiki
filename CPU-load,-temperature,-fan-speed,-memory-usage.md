@@ -21,7 +21,7 @@ Called with no argument, the script will display following data (if appropriate 
 
 ### Command
 ```
-python ~/tint2-executors/cpu-fan-memory.py [-C{components}] [-F] [-T]
+python ~/tint2-executors/cpu-fan-mem.py [-C{components}] [-F] [-N] [-T]
 ```
 
 ### Arguments:
@@ -29,20 +29,23 @@ python ~/tint2-executors/cpu-fan-memory.py [-C{components}] [-F] [-T]
 Customize display with arguments: -Cgpaqstfm -F -T
 
 ```
--C stands for Components (in any order and number):
+-C stands for Components:
+
     g - (g)raphical CPU load bar
     p - (p)ercentage for each core (text)
     a - (a)verage CPU load (text)
-    q - fre(q)ency for each thread OR
+    q - fre(q)ency for each thread
     Q - fre(Q)ency for each thread/max frequency
-    s - current CPU (s)peed OR
+    s - current CPU (s)peed
     S - current/max CPU (S)peed
     t - CPU (t)emperature
     f - (f)an speed
-    m - (m)emory in use OR
+    m - (m)emory in use
     M - (M)emory in use/total
+
 -F - use Fahrenheit instead of ℃
--T - print execution time
+-N - display field names (except for (g)raphical CPU load bar)
+-T - show execution time (for setting executor interval, see Wiki)
 ```
 
 If no `-C` argument given, `-CgStfM` will be used by default.
