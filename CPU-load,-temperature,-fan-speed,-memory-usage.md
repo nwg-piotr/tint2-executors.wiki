@@ -96,6 +96,13 @@ If you'd like to use (`g` **and**/**or** `p`) **and** `a`, the executor interval
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -Cga -T
 ▁_______ CPU: 3.2% [2.003s]
 ``` 
+Since data are being collected only once, multiple use of components doesn't change much:
+```
+piotr@ideapad ~ % python ~/tint2-executors/cpu-fan-mem.py -Cga -T   
+▁▂ 17.8% [2.003s]
+piotr@ideapad ~ % python ~/tint2-executors/cpu-fan-mem.py -Cggppaa -T
+▂▃ ▂▃ 25% 30% 25% 30% 25.1% 25.1% [2.004s]
+```
 
 ### Sample executor:
 
