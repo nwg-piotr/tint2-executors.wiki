@@ -74,7 +74,7 @@ ________ 1.8/3.3GHz 118.4℉ 2500/m 3.5/15.6GB
 
 ### Execution time:
 
-Since executing of some `psutil` functions, especially `psutil.cpu_percent` takes quite a long time, it makes sense to learn how long it takes your certain, customized command to produce output. To do so, use the `-T` argument:
+Since executing of the `psutil.cpu_percent()` function takes a certain time, it makes sense to learn how long it takes your customized command to produce output. To do so, use the `-T` argument:
 
 ```
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -CgStfM -T
