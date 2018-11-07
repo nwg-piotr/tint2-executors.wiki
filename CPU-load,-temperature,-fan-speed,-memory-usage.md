@@ -86,7 +86,7 @@ Execution of the command above takes 1.067 second. If so, it makes sense to set 
 execp_interval = 2
 ```
 
-**Why is it important?**
+**Why does it take so long?**
 
 1. Data collection for `g` and `p` component takes 1 second
 2. Data collection for `a` component takes another 1 second
