@@ -26,8 +26,6 @@ python ~/tint2-executors/cpu-fan-mem.py [-C{components}] [-F] [-N] [-T]
 
 ### Arguments:
 
-Customize display with arguments: -Cgpaqstfm -F -T
-
 ```
 -C stands for Components:
 
