@@ -45,7 +45,7 @@ Customize display with arguments: -Cgpaqstfm -F -T
 
 -F - use Fahrenheit instead of ℃
 -N - display field names (except for (g)raphical CPU load bar)
--T - show execution time (for setting executor interval, see Wiki)
+-T - show execution time (for setting executor interval, see below)
 ```
 
 If no `-C` argument given, `-CgStfM` will be used by default.
