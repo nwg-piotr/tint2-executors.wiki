@@ -91,7 +91,7 @@ execp_interval = 2
 1. Data collection for `g` and `p` component takes 1 second
 2. Data collection for `a` component takes another 1 second
 
-If you'd like to use (`g` and/or `p`) and `a`, the executor interval should be > 2 seconds.
+If you'd like to use (`g` **and**/**or** `p`) **and** `a`, the executor interval should be > 2 seconds.
 ```
 [piotr@asuspro ~]$ python ~/tint2-executors/cpu-fan-mem.py -Cga -T
 ▁_______ CPU: 3.2% [2.003s]
