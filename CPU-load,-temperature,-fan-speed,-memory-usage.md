@@ -40,13 +40,19 @@ python ~/tint2-executors/cpu-fan-mem.py [-C{components}] [-F] [-N] [-T]
     f - (f)an speed
     m - (m)emory in use
     M - (M)emory in use/total
+    w - s(w)ap memory in use
+    W - s(W)ap memory in use/total
+    d - (d)rives usage in %
+    D - (D)rives used/total
+    u - (u)ptime HH:MM
+    U - (U)ptime HH:MM:SS
 
 -F - use Fahrenheit instead of ℃
 -N - display field names (except for (g)raphical CPU load bar)
 -T - show execution time (for setting executor interval, see below)
 ```
 
-If no `-C` argument given, `-CgStfM` will be used by default.
+If no `-C` argument given, `-CgStfMu` will be used by default.
 
 Sample usage:
 
