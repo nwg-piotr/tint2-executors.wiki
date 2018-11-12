@@ -5,6 +5,10 @@ the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRoc
 
 ![Arch update notifier](http://nwg.pl/wiki-tint2-executors/arch-update.png)
 
+___
+**NOTE:** This script and executor heavily rely on the terminal and AUR helper installed on your machine. Copying to / use from another location recommended.
+___
+
 ## Dependencies:
 
 `pacman-contrib`, `xfce4-terminal` or another terminal, `trizen` or another AUR helper, `libnotify` and a [notification server](https://wiki.archlinux.org/index.php/Desktop_notifications#Notification_servers) to see the updates list as a notification (optionally).
