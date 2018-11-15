@@ -41,10 +41,11 @@ execp_rclick_command =
 execp_mclick_command = 
 execp_uwheel_command = python ~/tint2-executors/desktop.py n
 execp_dwheel_command = python ~/tint2-executors/desktop.py p
-execp_font_color = #000000 100
-execp_padding = 0 0
-execp_background_id = 0
+execp_font = Monospace 9
+execp_font_color = #eeeeee 100
+execp_padding = 5 0
+execp_background_id = 6
 execp_centered = 0
-execp_icon_w = 26
-execp_icon_h = 26
+execp_icon_w = 16
+execp_icon_h = 16
 ```
