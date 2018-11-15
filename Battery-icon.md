@@ -12,7 +12,9 @@ Note that the script __does not check if AC connected__, but if the battery is c
 
 ## Command:
 
-```~/tint2-executors/battery-icon.sh [-l]```
+```sh
+~/tint2-executors/battery-icon.sh [-l]
+```
 
 `-l` argument turns on textual level display
 
