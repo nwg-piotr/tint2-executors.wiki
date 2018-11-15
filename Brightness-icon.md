@@ -2,7 +2,7 @@
 
 This script displays an appropriate brightness icon, according to the current brightness level. Assign scroll up/down command to increase/decrease level. Use -l argument to display level as text next to the icon.
 
-![brightness icon](http://nwg.pl/wiki-tint2-executors/brightness-icon1.png)
+![brightness icon](http://nwg.pl/wiki-tint2-executors/icon-brightness.png)
 
 ## Dependencies:
 
