@@ -2,7 +2,7 @@
 
 This Python script displays current desktop indicator. It also allows to switch desktops.
 
-![desktop icon](http://nwg.pl/wiki-tint2-executors/desktop-icon.png)
+![desktop icon](http://nwg.pl/wiki-tint2-executors/icon-desktop.png)
 
 ### Command:
 
