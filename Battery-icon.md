@@ -8,11 +8,11 @@ Note that the script __does not check if AC connected__, but if the battery is c
 
 ## Dependencies:
 
-`acpi`; optionally (for left click notification): `libnotify`, `xfce4-notifyd` or another notification server
+`acpi`
 
 ## Command:
 
-`~/tint2-executors/battery-icon.sh`
+`~/tint2-executors/battery-icon.sh [-l]` -l turns on textual level display
 
 ## Sample executor:
 
@@ -20,7 +20,7 @@ Note that the script __does not check if AC connected__, but if the battery is c
 #-------------------------------------
 # Executor 6
 execp = new
-execp_command = ~/tint2-executors/battery-icon.sh
+execp_command = ~/tint2-executors/battery-icon.sh -l
 execp_interval = 30
 execp_has_icon = 1
 execp_cache_icon = 1
