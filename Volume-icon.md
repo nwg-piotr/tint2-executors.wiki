@@ -14,7 +14,7 @@ This script displays an appropriate volume icon, according to the current volume
 ~/tint2-executors/volume-icon.sh [-l]
 ```
 
--l argument turns on textual level display.
+`-l` argument turns on textual level display.
 
 ## Sample executor:
 
