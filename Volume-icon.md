@@ -1,16 +1,20 @@
 ## [volume-icon.sh](https://github.com/nwg-piotr/tint2-executors/blob/master/volume-icon.sh)
 
-This script displays an appropriate volume icon, according to the current volume level. Assign left | middle | right click commands to decrease | mute | increase the volume level.
+This script displays an appropriate volume icon, according to the current volume level. Assign scroll up/down command to increase/decrease level. Use -l argument to display level as text next to the icon.
 
-![volume icon](http://nwg.pl/wiki-tint2-executors/volume-icon.png)
+![volume icon](http://nwg.pl/wiki-tint2-executors/icon-volume.png)
 
 ## Dependencies:
 
-`alsa-utils`; for notifications (helper `notify-vol.sh` script called by the executor): `libnotify`, `xfce4-notifyd` or another notification server.
+`alsa-utils`
 
 ## Command:
 
-`~/tint2-executors/volume-icon.sh`
+```
+~/tint2-executors/volume-icon.sh [-l]
+```
+
+-l argument turns on textual level display.
 
 ## Sample executor:
 
