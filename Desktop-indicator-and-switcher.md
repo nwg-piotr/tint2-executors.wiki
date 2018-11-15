@@ -1,6 +1,6 @@
 ## [desktop.py](https://github.com/nwg-piotr/tint2-executors/blob/master/desktop.py)
 
-This Python script displays current desktop indicator. It also allows to switch desktops.
+This Python script displays current desktop indicator. Assign scroll up/down command to `n` (next) / `p` (previous) argument to switch desktops.
 
 ![desktop icon](http://nwg.pl/wiki-tint2-executors/icon-desktop.png)
 
