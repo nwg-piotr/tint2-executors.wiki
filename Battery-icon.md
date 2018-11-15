@@ -22,13 +22,13 @@ Note that the script __does not check if AC connected__, but if the battery is c
 
 ```
 #-------------------------------------
-# Executor 6
+# Executor 5
 execp = new
-execp_command = ~/tint2-executors/battery-icon.sh -l
+execp_command = ~/tint2-executors/battery-icon.sh
 execp_interval = 30
 execp_has_icon = 1
 execp_cache_icon = 1
-execp_continuous = 1
+execp_continuous = 0
 execp_markup = 1
 execp_tooltip = 
 execp_lclick_command = b=$(acpi -b) && notify-send "$b"
@@ -38,8 +38,8 @@ execp_uwheel_command =
 execp_dwheel_command = 
 execp_font_color = #000000 100
 execp_padding = 0 0
-execp_background_id = 0
+execp_background_id = 6
 execp_centered = 0
-execp_icon_w = 26
-execp_icon_h = 26
+execp_icon_w = 20
+execp_icon_h = 20
 ```
