@@ -3,7 +3,7 @@
 If you didn't decide to install `pamac`, you may miss an icon to show that updates are available. I really enjoy
 the [Arch Linux Updates Indicator GNOME extension](https://github.com/RaphaelRochet/arch-update) and took a look at its code. In contrary to the original, I decided to check both Arch repos and AUR at the same time.
 
-![Arch update notifier](http://nwg.pl/wiki-tint2-executors/arch-update-notifier.png)
+![Arch update notifier](http://nwg.pl/wiki-tint2-executors/arch-update.png)
 
 ___
 **NOTE:** This script and executor heavily rely on the terminal and AUR helper installed on your machine. Copying to / use from another location recommended.
