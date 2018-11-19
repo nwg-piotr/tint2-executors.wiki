@@ -15,7 +15,7 @@ ___
 
 ## Command: 
 
-~/tint2-executors/./arch-update.sh
+~/tint2-executors/arch-update.sh
 
 ## Customization:
 
@@ -37,7 +37,7 @@ replace `xfce4-terminal` with your terminal and `trizen` with your AUR helper.
 #-------------------------------------
 # Executor 1
 execp = new
-execp_command = ~/tint2-executors/./arch-update.sh
+execp_command = ~/tint2-executors/arch-update.sh
 execp_interval = 1800
 execp_has_icon = 1
 execp_cache_icon = 0
